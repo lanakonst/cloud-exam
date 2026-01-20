@@ -1,9 +1,3 @@
-
-'''
-@app.get("/")
-def root():
-    return {"message": "Hello World"}'''
-
 from fastapi import FastAPI
 from database import get_connection
 
@@ -18,3 +12,7 @@ def get_students():
     cursor.close()
     conn.close()
     return rows
+
+@app.get("/")
+def root():
+    return {"message": "Hello World"}
