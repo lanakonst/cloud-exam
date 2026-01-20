@@ -6,4 +6,6 @@ CREATE TABLE `student`(
 	`name` varchar(255) COLLATE utf8mb3_unicode_ci NOT NULL,
 	`gpa` float(3, 2) unsigned NOT NULL,
 	PRIMARY KEY (`student_id`)
-) ENGINE=InnoDB
+) ENGINE=InnoDB;
+
+SELECT 'student table created`;
